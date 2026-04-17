@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, serif;
+  
+  --color-brand-primary: #1A1A1A;
+  --color-brand-secondary: #FAF9F6;
+  --color-brand-accent: #C5A059;
+  
+  --radius-xl: 0.25rem;
+  --radius-2xl: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-secondary text-brand-primary font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-black;
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
